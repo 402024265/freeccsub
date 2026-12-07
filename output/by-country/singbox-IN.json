@@ -6,20 +6,23 @@
     {
       "type": "vless",
       "tag": "🇮🇳 印度 (India) 01 - xiaohe",
-      "server": "194.61.31.126",
-      "server_port": 2053,
-      "uuid": "5417d0d9-ba23-42a1-9425-bba5567a85e3",
+      "server": "wallweb-f078.shipzo.tech",
+      "server_port": 443,
+      "uuid": "781d1198-acd2-4aa9-a823-6452b469a330",
       "tls": {
         "enabled": true,
-        "server_name": "www.apple.com",
+        "server_name": "wallweb-f078.shipzo.tech",
+        "insecure": false,
         "utls": {
           "enabled": true,
-          "fingerprint": "random"
-        },
-        "reality": {
-          "enabled": true,
-          "public_key": "5_-ncZs7cENEH51O_uM5YeF3psaKwQLoFNXjj5HztGI",
-          "short_id": "83877c9bc8b1934e"
+          "fingerprint": "chrome"
+        }
+      },
+      "transport": {
+        "type": "ws",
+        "path": "/vless",
+        "headers": {
+          "Host": "wallweb-f078.shipzo.tech"
         }
       }
     },
@@ -52,11 +55,7 @@
       "tls": {
         "enabled": true,
         "server_name": "img2.plumstatic.com",
-        "insecure": false,
-        "utls": {
-          "enabled": true,
-          "fingerprint": "chrome"
-        }
+        "insecure": false
       },
       "transport": {
         "type": "ws",
