@@ -5,20 +5,12 @@ mode: rule
 log-level: info
 proxies:
 - name: 🇲🇾 马来西亚 (Malaysia) 01 - xiaohe
-  server: 162.159.135.42
-  port: 443
+  server: 151.244.14.18
+  port: 19999
   udp: true
-  type: vless
-  uuid: 507753ba-d5f4-4f42-94f1-050b3400410f
-  tls: true
-  servername: god.god-3490e3.workers.dev
-  skip-cert-verify: false
-  client-fingerprint: chrome
-  network: ws
-  ws-opts:
-    path: /?ed=2048
-    headers:
-      Host: god.god-3490e3.workers.dev
+  type: ss
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
 - name: 🇲🇾 马来西亚 (Malaysia) 02 - xiaohe
   server: 152.233.3.33
   port: 19999
